@@ -1,6 +1,6 @@
 # HACH News
 
-AI 早报与 HACH 日报的静态归档站。正式域名为 https://news.hachile.org/ 。当前没有真实日报内容，页面会展示空状态。
+[HACH News](https://news.hachile.org/) 按日期归档 AI 早报和 HACH 日报。在首页选择栏目和日期，点击标题即可查看或分享该期日报。每期内容保存在 [content/reports/](content/reports/) 下的独立 JSON 文件中。
 
 使用 Node.js 22 或更新版本，无第三方依赖。
 
@@ -12,9 +12,9 @@ npm run dev
 
 本地预览地址：`http://127.0.0.1:18776/`。修改源文件后重新运行构建；`dist/` 是可重新生成的发布目录，不要手动编辑或提交。
 
-## 后续 Muse 发布约定
+## Muse 发布约定
 
-上传功能尚未接入。Muse 后续可通过 GitHub 提交发布，不需要修改页面代码：
+Muse 可通过 GitHub 提交日报，无需修改页面代码。
 
 1. 新增或更新 `content/reports/YYYY-MM-DD-ai.json` 或 `content/reports/YYYY-MM-DD-hach.json`。
 2. 如果有日报长图，将图片加入 `public/media/`，JSON 中填写以 `/media/` 开头的路径。
